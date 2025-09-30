@@ -1,0 +1,6 @@
+/.env
+/node_modules
+/build
+/account-info.txt
+/Calendar.code-workspace
+/calendar.txt

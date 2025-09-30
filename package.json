@@ -1,0 +1,25 @@
+{
+  "name": "calendar",
+  "version": "0.1.0",
+  "main": "index.js",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test_connection": "node build/test/Connection.js",
+    "test_writeIn": "node build/test/WriteIn.js",
+    "test_account" : "node build/test/account.js",
+    "build": "tsc && clear",
+    "start": "node index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  },
+  "dependencies": {
+    "@types/node": "^22.13.14",
+    "dav": "^1.8.0",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.7",
+    "ical.js": "^2.1.0",
+    "uuid": "^11.1.0"
+  }
+}
